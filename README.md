@@ -1,4 +1,4 @@
-# Hi, I'm Anish Lokhande 👋
+# Hi, I'm Anish Lokhande.
 
 **Tech Head @ Rezonest Digital & Services**
 
