@@ -4,28 +4,17 @@
 
 ## About Me
 
-I'm a full-stack developer who leads all technical work at Rezonest Digital & Services. I joined as a Web Developer Intern in April 2026 and was promoted to Tech Head within two months. Since then, I've shipped 15+ production websites on WordPress, the MERN stack and Shopify, handling every one from planning to deployment.
+I'm a full-stack developer who leads all technical work at Rezonest Digital & Services.Since then, I've shipped 25+ production websites on WordPress, the MERN stack and Shopify, handling every one from planning to deployment.
 
 Right now I'm building custom ERP and CRM systems that help businesses manage their operations, customers and data in one place. I care about building software that is fast, reliable and solves real business problems.
 
 - 🧭 Lead all technical work: web development, e-commerce, ERP/CRM, hosting and deployment
-- 🚀 Shipped 15+ production websites, from planning to deployment
+- 🚀 Shipped 25+ production websites, from planning to deployment
 - 🏗️ Currently building custom ERP and CRM systems with the MERN stack
 - 🤖 Background in Python and machine learning (built an ML-based fraud detection system)
 - 🎓 B.Tech in Computer Science & Engineering (2022–2026)
 - 🏆 Second Year Topper · Published Researcher
 - 💬 Open to full-stack and technical leadership opportunities
-
----
-
-## 🚀 Featured Projects
-
-- **[Transaction Fraud Detection System](https://fraudalerts.netlify.app/)**
-  ML-based Streamlit app with real-time Twilio SMS and email alerts for suspicious transactions.
-- **[Metrix Traders](https://metrixtraders.netlify.app/)**
-  Web and mobile app for managing customer data, with business and marketing analytics.
-- **[Vibeify – Music Player](https://vibeiify.netlify.app/)**
-  Responsive music streaming web app with playlist management and a modern UI.
 
 ---
 
