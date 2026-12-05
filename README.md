@@ -1,10 +1,10 @@
 # Hi, I'm Anish Lokhande.
 
-**Tech Head @ Rezonest Digital & Services**
+**Tech Head @ Rezonest Digital & Services** · 🌐 [workanish.netlify.app](https://workanish.netlify.app/)
 
 ## About Me
 
-I'm a full-stack developer who leads all technical work at Rezonest Digital & Services.Since then, I've shipped 25+ production websites on WordPress, the MERN stack and Shopify, handling every one from planning to deployment.
+I'm a full-stack developer who leads all technical work at Rezonest Digital & Services. I've shipped 25+ production websites on WordPress, the MERN stack and Shopify, handling every one from planning to deployment.
 
 Right now I'm building custom ERP and CRM systems that help businesses manage their operations, customers and data in one place. I care about building software that is fast, reliable and solves real business problems.
 
@@ -15,6 +15,16 @@ Right now I'm building custom ERP and CRM systems that help businesses manage th
 - 🎓 B.Tech in Computer Science & Engineering (2022–2026)
 - 🏆 Second Year Topper · Published Researcher
 - 💬 Open to full-stack and technical leadership opportunities
+
+---
+
+## 🚀 Featured Projects
+
+- **[Transaction Fraud Detection System](https://fraudalerts.netlify.app/)**: ML-based Streamlit app with real-time Twilio SMS/email alerts
+- **[Metrix Traders](https://metrixtraders.netlify.app/)**: Business analysis and marketing management platform
+- **[Vibeify](https://vibeiify.netlify.app/)**: Responsive music streaming web app
+
+👉 See more of my work at **[workanish.netlify.app](https://workanish.netlify.app/)**
 
 ---
 
@@ -32,7 +42,7 @@ Right now I'm building custom ERP and CRM systems that help businesses manage th
 ---
 
 ## 🌐 Connect with Me
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anish-lokhande/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anishlokhande123@gmail.com)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=googlechrome&logoColor=white)](https://workanish.netlify.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/anish-lokhande/) [![Email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:anishlokhande123@gmail.com)
 
 ---
 
