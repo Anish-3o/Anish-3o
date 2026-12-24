@@ -20,6 +20,12 @@ Right now I'm building custom ERP and CRM systems that help businesses manage th
 
 ---
 
+## 🏗️ Currently Building
+
+**Custom ERP & CRM systems** (MERN stack): business software that brings operations, customers and data together in one place, so teams don't have to manage them separately.
+
+---
+
 ## 🚀 Featured Projects
 
 - **[Transaction Fraud Detection System](https://fraudalerts.netlify.app/)**: ML-based Streamlit app with real-time Twilio SMS/email alerts
