@@ -2,6 +2,8 @@
 
 **Tech Head @ Rezonest Digital & Services** · 🌐 [workanish.netlify.app](https://workanish.netlify.app/)
 
+[![Websites Shipped](https://img.shields.io/badge/Websites_Shipped-25%2B-2ea44f?style=for-the-badge)](https://workanish.netlify.app/) [![Open to Opportunities](https://img.shields.io/badge/Open_to-Opportunities-0078D4?style=for-the-badge)](https://www.linkedin.com/in/anish-lokhande/)
+
 ## About Me
 
 I'm a full-stack developer who leads all technical work at Rezonest Digital & Services. I've shipped 25+ production websites on WordPress, the MERN stack and Shopify, handling every one from planning to deployment.
