@@ -28,6 +28,7 @@ Right now I'm building custom ERP and CRM systems that help businesses manage th
 
 ## 🚀 Featured Projects
 
+- **[BillBol](https://billbol.vercel.app)**: Voice-first billing app for Indian kirana stores, with Hindi, Hinglish and Marathi voice input, GST bills and UPI QR (React, Express, MongoDB)
 - **[Transaction Fraud Detection System](https://fraudalerts.netlify.app/)**: ML-based Streamlit app with real-time Twilio SMS/email alerts
 - **[Metrix Traders](https://metrixtraders.netlify.app/)**: Business analysis and marketing management platform
 - **[Vibeify](https://vibeiify.netlify.app/)**: Responsive music streaming web app
